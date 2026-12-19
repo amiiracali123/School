@@ -39,7 +39,7 @@ student={
 }
 student.age=21,
 student.grade="A",
-console.log(student);,
+console.log(student);
 
 q5
 customer={
